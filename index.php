@@ -19,7 +19,7 @@
 
         <!-- Registration Logo -->
         <div class="logo">
-            <img src="images/logo.png"
+            <img src="images/logo.png.jpeg"
                  alt="Student Registration Portal Logo">
         </div>
 
